@@ -1,10 +1,10 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pinacoteca — Protótipo de Média Fidelidade</title>
-    <link rel="stylesheet" href="styles.css" />
+  <title>Pinacoteca - Protótipo de Média Fidelidade</title>
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <div class="shell">
@@ -13,146 +13,214 @@
         <div class="brand-mark">P</div>
         <div class="brand-copy">
           <small>Protótipo de média fidelidade</small>
-          <strong>Pinacoteca • percurso digital de descoberta</strong>
+          <strong>Pinacoteca • descoberta, contexto e visita</strong>
         </div>
       </div>
-      <nav class="nav">
+
+      <nav class="nav" aria-label="Seções principais">
         <a href="#inicio" class="active">Início</a>
-        <a href="#acervo">Explorar acervo</a>
-        <a href="#trilhas">Trilhas curatoriais</a>
+        <a href="#acervo">Acervo</a>
+        <a href="#trilhas">Trilhas</a>
         <a href="#educativo">Educativo</a>
         <a href="#acessibilidade">Acessibilidade</a>
       </nav>
-      <div class="toolbar">
-        <button id="toggleContrast">Contraste</button>
-        <button id="decreaseFont">A-</button>
-        <button id="increaseFont">A+</button>
-        <button id="openAssistantTop">Assistente</button>
+
+      <div class="toolbar" aria-label="Ajustes de interface">
+        <button id="jumpToSearch" class="toolbar-search" type="button" aria-controls="siteSearchPanel" aria-label="Ir para a pesquisa">
+          <span class="toolbar-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false" aria-hidden="true">
+              <circle cx="11" cy="11" r="6"></circle>
+              <path d="M16 16L21 21"></path>
+            </svg>
+          </span>
+          <span>Pesquisa</span>
+        </button>
+        <button id="toggleContrast" type="button">Alto contraste</button>
+        <button id="decreaseFont" type="button">A-</button>
+        <button id="increaseFont" type="button">A+</button>
+        <button id="openAssistantTop" type="button">Assistente</button>
       </div>
     </header>
 
-    <section class="hero section" id="inicio">
-      <div class="panel glass">
+    <section class="hero section reveal delay-1" id="inicio">
+      <div class="panel glass hero-copy">
         <span class="eyebrow">Descoberta, contexto e visita em uma experiência integrada</span>
-        <h1>Explore a Pinacoteca a partir do seu próprio caminho.</h1>
+        <p class="hero-kicker">Uma proposta de redesign mais acolhedora, orientada por jornada e com foco em encontrabilidade.</p>
+        <h1>Explore a Pinacoteca por intenção, contexto e percurso.</h1>
         <p>
-          Um protótipo de redesign que integra visita, acervo, conteúdo educativo e recursos acessíveis
-          em uma jornada mais clara, intuitiva e orientada por intenção de uso.
+          Este protótipo reorganiza o acesso ao acervo para que o usuário encontre com mais clareza
+          o que quer fazer: visitar, pesquisar, mediar, aprender ou usar recursos acessíveis.
         </p>
 
         <div class="search-wrap">
           <div class="searchbar">
-            <input id="globalSearch" type="text" placeholder="Pesquise em linguagem natural: “quero obras sobre trabalho e cidade”" />
-            <button class="btn primary" id="runSearch">Buscar</button>
-            <button class="btn secondary" id="openAssistantHero">Assistente</button>
+            <input
+              id="globalSearch"
+              type="text"
+              placeholder='Pesquise em linguagem natural: "quero obras sobre trabalho e cidade"'
+            />
+            <button class="btn primary" id="runSearch" type="button">Buscar</button>
+            <button class="btn secondary" id="openAssistantHero" type="button">Assistente</button>
           </div>
+
           <div class="prompt-row">
-            <button class="chip prompt">obras modernistas com contexto histórico</button>
-            <button class="chip prompt">artistas mulheres brasileiras</button>
-            <button class="chip prompt">trilha para visita escolar</button>
-            <button class="chip prompt">conteúdos com audiodescrição</button>
+            <button class="chip prompt query-link" type="button" data-query="obras modernistas com contexto histórico">obras modernistas com contexto histórico</button>
+            <button class="chip prompt query-link" type="button" data-query="artistas mulheres brasileiras">artistas mulheres brasileiras</button>
+            <button class="chip prompt query-link" type="button" data-query="trilha para visita escolar">trilha para visita escolar</button>
+            <button class="chip prompt query-link" type="button" data-query="conteúdos com audiodescrição">conteúdos com audiodescrição</button>
           </div>
         </div>
 
-        <div class="hero-grid">
-          <div class="stat-card">
+        <div class="hero-highlights">
+          <div class="highlight-card">
             <strong>Busca híbrida</strong>
-            <span class="muted">Linguagem natural, índice, filtros e relações curatoriais.</span>
+            <span class="muted">Linguagem natural, filtros e relações curatoriais na mesma experiência.</span>
           </div>
-          <div class="stat-card">
+          <div class="highlight-card">
             <strong>Contexto vivo</strong>
-            <span class="muted">Obras, artistas, períodos e temas conectados em rede.</span>
+            <span class="muted">Obras, artistas, períodos e temas conectados em rede de descoberta.</span>
           </div>
-          <div class="stat-card">
+          <div class="highlight-card">
             <strong>Acesso ampliado</strong>
-            <span class="muted">Contraste, foco, texto escalável, Libras e audiodescrição.</span>
+            <span class="muted">Contraste, foco visível, texto escalável, Libras e audiodescrição.</span>
           </div>
-          <div class="stat-card">
-            <strong>Planejamento de visita</strong>
-            <span class="muted">Informações práticas integradas ao acervo e à programação.</span>
+          <div class="highlight-card">
+            <strong>Visita conectada</strong>
+            <span class="muted">Percursos, edifícios, recursos de visita e mediação no mesmo fluxo.</span>
           </div>
         </div>
       </div>
 
-      <div class="panel feature-art glass">
+      <div class="panel feature-art glass reveal delay-2">
         <div class="hero-visual">
           <div class="painting">
             <div>
-              <span class="eyebrow" style="background: rgba(255,255,255,0.12); color: rgba(255,255,255,0.9); border-color: rgba(255,255,255,0.15);">Trilha em destaque</span>
-              <h2 style="max-width: 10ch; color: white;">Da cidade ao trabalho: um percurso curatorial</h2>
+              <span class="eyebrow hero-eyebrow">Trilha em destaque</span>
+              <h2>Da cidade ao trabalho: um percurso curatorial</h2>
             </div>
+
             <div>
-              <p style="color: rgba(255,255,255,0.86); max-width: 42ch; margin: 0 0 12px;">Uma experiência que relaciona obras, artistas e contexto histórico para apoiar descoberta, pesquisa e mediação cultural.</p>
+              <p class="painting-copy">
+                Uma experiência que relaciona obras, artistas e contexto histórico para apoiar
+                descoberta, pesquisa e mediação cultural em um percurso mais claro.
+              </p>
               <div class="tag-row">
-                <span class="pill">8 obras</span>
+                <span class="pill">8 conteúdos</span>
                 <span class="pill">2 edifícios</span>
                 <span class="pill">Áudio + texto</span>
               </div>
             </div>
           </div>
+
           <div class="floating-cards">
             <div class="micro">
               <strong>Modelo conceitual</strong>
-              <span class="muted">Explorar • Compreender • Relacionar • Planejar visita</span>
+              <span class="muted">Explorar, compreender, relacionar e planejar a visita.</span>
             </div>
             <div class="micro">
-              <strong>Arquitetura orientada por jornada</strong>
-              <span class="muted">Visitante, estudante, educador e pesquisador.</span>
+              <strong>Arquitetura por jornada</strong>
+              <span class="muted">Visitante, estudante, educador e pesquisador no centro da navegação.</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section">
-      <div class="section-header">
+    <section class="section curation-strip reveal delay-2" aria-labelledby="como-comecar-title">
+      <div class="section-header compact">
         <div>
-          <h2>Entradas por intenção de uso</h2>
-          <p class="section-subtitle">A navegação deixa de ser apenas institucional e passa a responder a tarefas reais dos diferentes públicos.</p>
+          <span class="section-label">Como começar</span>
+          <h2 id="como-comecar-title">A interface passa a orientar a ação, não só apresentar conteúdo</h2>
+          <p class="section-subtitle">O usuário encontra pontos de entrada mais humanos e menos institucionais.</p>
         </div>
       </div>
+
+      <div class="orientation-grid">
+        <article class="orientation-card card">
+          <span class="orientation-step">1</span>
+          <h3>Escolha sua intenção</h3>
+          <p>Comece pelo que deseja fazer agora: visitar, pesquisar, aprender ou encontrar recursos acessíveis.</p>
+          <button class="mini-link query-link" type="button" data-query="quero planejar minha visita e ver as exposições em cartaz">Começar pela visita</button>
+        </article>
+
+        <article class="orientation-card card">
+          <span class="orientation-step">2</span>
+          <h3>Refine por contexto</h3>
+          <p>Combine busca em linguagem natural com tema, período, edifício e camadas de acessibilidade.</p>
+          <button class="mini-link query-link" type="button" data-query="quero pesquisar obras sobre trabalho, cidade e modernismo">Abrir busca contextual</button>
+        </article>
+
+        <article class="orientation-card card">
+          <span class="orientation-step">3</span>
+          <h3>Leve a descoberta adiante</h3>
+          <p>Transforme resultados em trilhas, mediação pedagógica e planejamento de visita conectada.</p>
+          <button class="mini-link query-link" type="button" data-query="preciso de uma trilha pedagógica sobre arte brasileira para ensino médio">Criar trilha educativa</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="section reveal delay-3">
+      <div class="section-header">
+        <div>
+          <span class="section-label">Entradas por jornada</span>
+          <h2>Entradas por intenção de uso</h2>
+          <p class="section-subtitle">A navegação responde a tarefas reais dos diferentes públicos e reduz a sensação de dispersão.</p>
+        </div>
+      </div>
+
       <div class="journeys">
         <article class="card">
           <span class="badge">Visitante geral</span>
           <h3>Quero visitar com praticidade</h3>
           <p>Encontrar exposições, horários, ingressos, localização e recursos de visita em poucos passos.</p>
-          <button class="mini-link journey-link" data-query="quero planejar minha visita e ver as exposições em cartaz">Entrar por visita</button>
+          <button class="mini-link query-link" type="button" data-query="quero planejar minha visita e ver as exposições em cartaz">Entrar por visita</button>
         </article>
+
         <article class="card">
           <span class="badge">Estudante</span>
           <h3>Quero pesquisar sem saber o termo exato</h3>
           <p>Buscar por temas, contextos históricos, movimentos e relações entre artistas e obras.</p>
-          <button class="mini-link journey-link" data-query="quero pesquisar obras sobre trabalho, cidade e modernismo">Explorar pesquisa</button>
+          <button class="mini-link query-link" type="button" data-query="quero pesquisar obras sobre trabalho, cidade e modernismo">Explorar pesquisa</button>
         </article>
+
         <article class="card">
           <span class="badge">Educador</span>
           <h3>Quero montar uma trilha pedagógica</h3>
           <p>Organizar materiais, percursos temáticos e conteúdos educativos para mediação em sala e visita escolar.</p>
-          <button class="mini-link journey-link" data-query="preciso de uma trilha pedagógica sobre arte brasileira para ensino médio">Abrir trilhas</button>
+          <button class="mini-link query-link" type="button" data-query="preciso de uma trilha pedagógica sobre arte brasileira para ensino médio">Abrir trilhas</button>
         </article>
+
         <article class="card">
-          <span class="badge">Pesquisador + acessibilidade</span>
+          <span class="badge">Pesquisa + acessibilidade</span>
           <h3>Quero profundidade com autonomia</h3>
           <p>Acessar metadados, contexto curatorial e recursos assistivos em uma interface clara e consistente.</p>
-          <button class="mini-link journey-link" data-query="mostrar obras com acessibilidade, contexto histórico e audiodescrição">Explorar com acessibilidade</button>
+          <button class="mini-link query-link" type="button" data-query="mostrar obras com acessibilidade, contexto histórico e audiodescrição">Explorar com acessibilidade</button>
         </article>
       </div>
     </section>
 
-    <section class="section" id="acervo">
+    <section class="section reveal delay-3" id="acervo">
       <div class="section-header">
         <div>
+          <span class="section-label">Exploração principal</span>
           <h2>Explorar acervo</h2>
           <p class="section-subtitle">Busca natural, filtros, recomendações e contextualização histórica em uma mesma tela.</p>
         </div>
-        <div class="toggle-group">
-          <button class="chip active view-toggle" data-view="grid">Grade</button>
-          <button class="chip view-toggle" data-view="focus">Percurso curatorial</button>
+
+        <div class="toggle-group" aria-label="Modo de visualização">
+          <button class="chip active view-toggle" type="button" data-view="grid">Grade</button>
+          <button class="chip view-toggle" type="button" data-view="focus">Percurso curatorial</button>
         </div>
       </div>
 
       <div class="workspace">
         <aside class="filters">
+          <div class="filter-group filter-intro">
+            <span class="badge">Comece por aqui</span>
+            <h3>Monte uma descoberta progressiva</h3>
+            <p class="muted">Comece com a intenção de uso e refine por tema, período ou acessibilidade.</p>
+          </div>
+
           <div class="filter-group">
             <label for="typeFilter">Tipo de conteúdo</label>
             <select id="typeFilter">
@@ -162,6 +230,7 @@
               <option value="educativo">Educativo</option>
             </select>
           </div>
+
           <div class="filter-group">
             <label for="periodFilter">Período</label>
             <select id="periodFilter">
@@ -171,6 +240,7 @@
               <option value="academico">Acadêmico</option>
             </select>
           </div>
+
           <div class="filter-group">
             <label for="themeFilter">Tema</label>
             <select id="themeFilter">
@@ -181,6 +251,7 @@
               <option value="paisagem">Paisagem</option>
             </select>
           </div>
+
           <div class="filter-group">
             <label for="buildingFilter">Edifício</label>
             <select id="buildingFilter">
@@ -190,119 +261,214 @@
               <option value="pina-estacao">Pina Estação</option>
             </select>
           </div>
+
           <div class="filter-group">
             <label>Camadas de acessibilidade</label>
-            <label><input type="checkbox" id="accAudio" /> Audiodescrição</label>
-            <label><input type="checkbox" id="accLibras" /> Libras</label>
-            <label><input type="checkbox" id="accKeyboard" /> Navegação por teclado</label>
+            <div class="checkbox-list">
+              <label class="check-option"><input type="checkbox" id="accAudio" /> Audiodescrição</label>
+              <label class="check-option"><input type="checkbox" id="accLibras" /> Libras</label>
+              <label class="check-option"><input type="checkbox" id="accKeyboard" /> Navegação por teclado</label>
+            </div>
           </div>
+
+          <div class="filter-group">
+            <strong>Atalhos de descoberta</strong>
+            <div class="chip-stack">
+              <button class="chip query-link" type="button" data-query="quero planejar minha visita e ver as exposições em cartaz">Planejar visita</button>
+              <button class="chip query-link" type="button" data-query="arte brasileira para ensino médio" data-type="trilha">Ensino médio</button>
+              <button class="chip query-link" type="button" data-query="conteúdos com audiodescrição" data-audio="true">Audiodescrição</button>
+              <button class="chip query-link" type="button" data-query="cidade e trabalho na arte brasileira" data-theme="cidade">Cidade e trabalho</button>
+            </div>
+          </div>
+
           <div class="filter-group">
             <strong>Resumo da proposta</strong>
-            <p class="muted" style="margin:0;">Este protótipo transforma o site em uma plataforma integrada de visita, pesquisa, descoberta e mediação cultural.</p>
+            <p class="muted">O protótipo transforma o site em uma plataforma integrada de visita, pesquisa, descoberta e mediação cultural.</p>
           </div>
         </aside>
 
-        <div>
-          <div class="result-toolbar card" style="padding:18px 20px;">
-            <div>
-              <strong id="resultCount">6 resultados</strong>
-              <p class="muted" id="resultLabel" style="margin:4px 0 0;">Exibindo conteúdos relacionados à descoberta do acervo.</p>
+        <div class="search-column">
+          <section class="search-panel card" id="siteSearchPanel" aria-labelledby="searchPanelTitle">
+            <div class="search-layout">
+              <div class="search-main">
+                <span class="badge">Aba de pesquisa</span>
+                <h3 id="searchPanelTitle">Pesquise no site de forma clara e direta</h3>
+                <p class="muted">Digite um tema, artista, tipo de conteúdo ou necessidade de visita. Se houver resultados, eles aparecem abaixo. Se não houver, a interface informa isso claramente.</p>
+
+                <div class="searchbar searchbar-panel">
+                  <input
+                    id="searchPanelInput"
+                    type="text"
+                    placeholder='Ex.: artistas mulheres brasileiras, visita acessível ou modernismo'
+                  />
+                  <button class="btn primary" id="runSearchPanel" type="button">Pesquisar</button>
+                  <button class="btn secondary" id="clearSearchQuery" type="button">Limpar busca</button>
+                </div>
+
+                <div class="scope-tabs" aria-label="Tipo de pesquisa">
+                  <button class="scope-tab active" type="button" data-search-scope="todos">Tudo</button>
+                  <button class="scope-tab" type="button" data-search-scope="obra">Obras</button>
+                  <button class="scope-tab" type="button" data-search-scope="trilha">Trilhas</button>
+                  <button class="scope-tab" type="button" data-search-scope="educativo">Educativo</button>
+                </div>
+              </div>
+
+              <aside class="search-aside">
+                <div class="search-status-card" id="searchStatusCard">
+                  <span class="search-status-badge neutral" id="searchStatusBadge">Busca pronta</span>
+                  <strong id="searchStatusTitle">Use a pesquisa para localizar conteúdos do site</strong>
+                  <p class="muted" id="searchStatusText">Você pode pesquisar por tema, artista, trilha, visita, acessibilidade ou conteúdo educativo.</p>
+                </div>
+
+                <div class="search-tips">
+                  <strong>Dicas de busca</strong>
+                  <button class="search-tip query-link" type="button" data-query="obras modernistas">obras modernistas</button>
+                  <button class="search-tip query-link" type="button" data-query="visita acessível" data-keyboard="true">visita acessível</button>
+                  <button class="search-tip query-link" type="button" data-query="materiais educativos" data-type="educativo">materiais educativos</button>
+                </div>
+              </aside>
             </div>
+          </section>
+
+          <div class="result-toolbar card">
+            <div class="toolbar-copy">
+              <strong id="resultCount">8 resultados</strong>
+              <p class="muted" id="resultLabel">Explore conteúdos relacionados a visita, pesquisa, trilhas e acessibilidade.</p>
+            </div>
+
             <div class="toggle-group">
-              <button class="chip" id="clearFilters">Limpar filtros</button>
-              <button class="chip" id="showRecommendations">Ver recomendações</button>
+              <button class="chip" id="clearFilters" type="button">Limpar filtros</button>
+              <button class="chip" id="showRecommendations" type="button">Ver recomendações</button>
             </div>
           </div>
+
+          <div id="activeFilters" class="active-filters" aria-live="polite"></div>
+
+          <div id="emptyState" class="empty-state card" hidden>
+            <span class="badge">Refinar a busca</span>
+            <h3 id="emptyStateTitle">Nenhum resultado com essa combinação</h3>
+            <p id="emptyStateText">Tente remover um filtro ou use um dos atalhos abaixo para retomar a exploração.</p>
+            <div class="empty-actions">
+              <button class="mini-link query-link" type="button" data-query="quero planejar minha visita e ver as exposições em cartaz">Planejar visita</button>
+              <button class="mini-link query-link" type="button" data-query="artistas mulheres brasileiras">Artistas mulheres</button>
+              <button class="mini-link query-link" type="button" data-query="conteúdos com audiodescrição" data-audio="true">Conteúdos acessíveis</button>
+            </div>
+          </div>
+
           <div id="results" class="results-grid"></div>
         </div>
       </div>
     </section>
 
-    <section class="section" id="trilhas">
+    <section class="section reveal delay-4" id="trilhas">
       <div class="section-header">
         <div>
+          <span class="section-label">Percursos guiados</span>
           <h2>Trilhas curatoriais e descobertas guiadas</h2>
-          <p class="section-subtitle">Metáforas de percurso ajudam a transformar o acervo em uma rede de relações interpretativas.</p>
+          <p class="section-subtitle">Percursos ajudam a transformar o acervo em uma rede de relações interpretativas e mais memoráveis.</p>
         </div>
       </div>
+
       <div class="trail-grid">
         <article class="card">
           <span class="badge">Trilha temática</span>
           <h3>Corpo, identidade e representação</h3>
           <p>Um percurso com obras e textos de apoio para compreender narrativas visuais sobre identidade e memória.</p>
-          <button class="mini-link trail-open" data-id="1">Abrir trilha</button>
+          <button class="mini-link query-link" type="button" data-query="corpo identidade representação">Abrir trilha</button>
         </article>
+
         <article class="card">
           <span class="badge">Trilha educativa</span>
           <h3>Arte brasileira para ensino médio</h3>
           <p>Sequência pensada para educadores, com apoio de mediação, perguntas disparadoras e materiais complementares.</p>
-          <button class="mini-link trail-open" data-id="2">Abrir trilha</button>
+          <button class="mini-link query-link" type="button" data-query="trilha pedagógica ensino médio" data-type="trilha">Abrir trilha</button>
         </article>
+
         <article class="card">
           <span class="badge">Trilha acessível</span>
           <h3>Exploração multissensorial do acervo</h3>
           <p>Roteiro com audiodescrição, Libras, texto simplificado e foco em autonomia de navegação.</p>
-          <button class="mini-link trail-open" data-id="3">Abrir trilha</button>
+          <button class="mini-link query-link" type="button" data-query="acessibilidade audiodescrição libras" data-audio="true" data-libras="true">Abrir trilha</button>
         </article>
       </div>
     </section>
 
-    <section class="section" id="educativo">
+    <section class="section reveal delay-4" id="educativo">
       <div class="section-header">
         <div>
+          <span class="section-label">Mediação integrada</span>
           <h2>Camada educativa integrada</h2>
           <p class="section-subtitle">Materiais, mediação e conteúdos relacionados ao acervo, sem ruptura entre aprender e pesquisar.</p>
         </div>
       </div>
+
       <div class="resource-grid">
         <article class="card timeline">
           <h3>Roteiro pedagógico</h3>
+
           <div class="timeline-item">
             <strong>Antes</strong>
-            <div><strong>Preparação em sala</strong><p class="muted">Contextualização histórica, conceitos-chave e seleção de obras.</p></div>
+            <div>
+              <strong>Preparação em sala</strong>
+              <p class="muted">Contextualização histórica, conceitos-chave e seleção de obras.</p>
+            </div>
           </div>
+
           <div class="timeline-item">
             <strong>Durante</strong>
-            <div><strong>Visita mediada</strong><p class="muted">Perguntas, comparações visuais e observação guiada.</p></div>
+            <div>
+              <strong>Visita mediada</strong>
+              <p class="muted">Perguntas, comparações visuais e observação guiada.</p>
+            </div>
           </div>
+
           <div class="timeline-item">
             <strong>Depois</strong>
-            <div><strong>Desdobramentos</strong><p class="muted">Produções dos estudantes e aprofundamento via trilhas digitais.</p></div>
+            <div>
+              <strong>Desdobramentos</strong>
+              <p class="muted">Produções dos estudantes e aprofundamento via trilhas digitais.</p>
+            </div>
           </div>
         </article>
+
         <article class="card">
           <span class="badge">Conteúdo em destaque</span>
           <h3>Materiais para mediação cultural</h3>
           <p>Guias, textos curatoriais e conexões entre obras e artistas para ampliar o entendimento do acervo.</p>
-          <button class="mini-link journey-link" data-query="mostrar materiais educativos e textos curatoriais">Ver materiais</button>
+          <button class="mini-link query-link" type="button" data-query="mostrar materiais educativos e textos curatoriais">Ver materiais</button>
         </article>
+
         <article class="card">
           <span class="badge">Ferramenta auxiliar</span>
           <h3>Assistente conversacional</h3>
           <p>Apoia busca, orientação, acessibilidade e descoberta por meio de perguntas abertas em linguagem natural.</p>
-          <button class="mini-link" id="openAssistantEducativo">Conversar agora</button>
+          <button class="mini-link" id="openAssistantEducativo" type="button">Conversar agora</button>
         </article>
       </div>
     </section>
 
-    <section class="section" id="acessibilidade">
+    <section class="section reveal delay-5" id="acessibilidade">
       <div class="section-header">
         <div>
-          <h2>Acessibilidade como camada estrutural</h2>
+          <span class="section-label">Acessibilidade estrutural</span>
+          <h2>Acessibilidade como camada permanente</h2>
           <p class="section-subtitle">O redesign incorpora recursos assistivos diretamente na experiência, e não como elementos periféricos.</p>
         </div>
       </div>
+
       <div class="access-grid">
         <article class="card">
           <span class="badge">Leitura e contraste</span>
-          <h3>Texto ajustável + alto contraste</h3>
+          <h3>Texto ajustável e alto contraste</h3>
           <p>Escala tipográfica e tema de contraste podem ser ativados em qualquer ponto da navegação.</p>
         </article>
+
         <article class="card">
           <span class="badge">Navegação assistiva</span>
           <h3>Foco visível e rotulagem textual</h3>
           <p>Componentes acionáveis têm estados claros e linguagem consistente para teclado e leitor de tela.</p>
         </article>
+
         <article class="card">
           <span class="badge">Camadas de conteúdo</span>
           <h3>Audiodescrição, Libras e texto simplificado</h3>
@@ -311,74 +477,122 @@
       </div>
     </section>
 
-    <section class="section">
-      <div class="panel glass">
+    <section class="section reveal delay-5">
+      <div class="panel glass visit-panel">
         <div class="split">
           <div>
             <span class="eyebrow">Planejamento de visita</span>
             <h2>Visita, exposição e acervo em continuidade</h2>
-            <p>Ao localizar uma obra ou trilha, o usuário também encontra edifício, localização, duração sugerida, acessibilidade e possíveis conexões com exposições e recursos digitais.</p>
+            <p>
+              Ao localizar uma obra ou trilha, o usuário também encontra edifício, localização,
+              duração sugerida, acessibilidade e possíveis conexões com exposições e recursos digitais.
+            </p>
+
             <div class="tag-row">
-              <span class="pill" style="color:var(--ink); background: var(--primary-soft); border-color: transparent;">Horários</span>
-              <span class="pill" style="color:var(--ink); background: var(--primary-soft); border-color: transparent;">Ingressos</span>
-              <span class="pill" style="color:var(--ink); background: var(--primary-soft); border-color: transparent;">Como chegar</span>
-              <span class="pill" style="color:var(--ink); background: var(--primary-soft); border-color: transparent;">Recursos de visita</span>
+              <span class="pill visit-pill">Horários</span>
+              <span class="pill visit-pill">Ingressos</span>
+              <span class="pill visit-pill">Como chegar</span>
+              <span class="pill visit-pill">Recursos de visita</span>
             </div>
           </div>
-          <div class="card" style="box-shadow:none;">
+
+          <div class="card visit-card">
             <span class="badge">Exemplo de jornada</span>
+
             <div class="timeline-item">
               <strong>1</strong>
-              <div><strong>Pesquisar um tema</strong><p class="muted">“Cidade e trabalho na arte brasileira”.</p></div>
+              <div>
+                <strong>Pesquisar um tema</strong>
+                <p class="muted">"Cidade e trabalho na arte brasileira".</p>
+              </div>
             </div>
+
             <div class="timeline-item">
               <strong>2</strong>
-              <div><strong>Explorar resultados e relações</strong><p class="muted">Obras, artistas, contexto e trilhas relacionadas.</p></div>
+              <div>
+                <strong>Explorar resultados e relações</strong>
+                <p class="muted">Obras, artistas, contexto e trilhas relacionadas.</p>
+              </div>
             </div>
+
             <div class="timeline-item">
               <strong>3</strong>
-              <div><strong>Planejar a visita</strong><p class="muted">Ver onde a obra está, acessibilidade e percurso sugerido.</p></div>
+              <div>
+                <strong>Planejar a visita</strong>
+                <p class="muted">Ver onde a obra está, acessibilidade e percurso sugerido.</p>
+              </div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <p class="footer-note">Protótipo conceitual em HTML, CSS e JS • foco em usabilidade, mediação cultural, encontrabilidade e acessibilidade.</p>
+    <p class="footer-note">Protótipo conceitual em HTML, CSS e JS com foco em usabilidade, mediação cultural, encontrabilidade e acessibilidade.</p>
   </div>
-  <button class="assistant-fab" id="assistantFab" aria-label="Abrir assistente acessível" aria-controls="assistantPanel" aria-expanded="false">✦</button>
 
-  <aside class="assistant-panel" id="assistantPanel" role="dialog" aria-modal="false" aria-labelledby="assistantTitle" aria-describedby="assistantDesc">
+  <button
+    class="assistant-fab"
+    id="assistantFab"
+    type="button"
+    aria-label="Abrir assistente acessível"
+    aria-controls="assistantPanel"
+    aria-expanded="false"
+  >
+    IA
+  </button>
+
+  <aside
+    class="assistant-panel"
+    id="assistantPanel"
+    role="dialog"
+    aria-modal="false"
+    aria-labelledby="assistantTitle"
+    aria-describedby="assistantDesc"
+  >
     <div class="panel-header">
       <div>
         <strong id="assistantTitle">Assistente da Pinacoteca</strong>
-        <p class="muted" id="assistantDesc" style="margin: 4px 0 0;">Apoio para busca, visita e acessibilidade, com linguagem simples, teclado e leitura em voz alta.</p>
+        <p class="muted" id="assistantDesc">Apoio para busca, visita e acessibilidade, com linguagem simples, teclado e leitura em voz alta.</p>
       </div>
-      <button class="close-btn" id="closeAssistant" aria-label="Fechar assistente">✕</button>
+      <button class="close-btn" id="closeAssistant" type="button" aria-label="Fechar assistente">&times;</button>
     </div>
+
     <div class="assistant-toolbar" aria-label="Recursos do assistente">
-      <button class="assistant-tool" id="assistantSimpleToggle" aria-pressed="false">Linguagem simples</button>
-      <button class="assistant-tool" id="assistantSpeechToggle" aria-pressed="false">Ler respostas</button>
-      <button class="assistant-tool" id="assistantShortcutHelp">Atalhos</button>
+      <button class="assistant-tool" id="assistantSimpleToggle" type="button" aria-pressed="false">Linguagem simples</button>
+      <button class="assistant-tool" id="assistantSpeechToggle" type="button" aria-pressed="false">Ler respostas</button>
+      <button class="assistant-tool" id="assistantShortcutHelp" type="button">Atalhos</button>
     </div>
+
     <div class="assistant-quick">
       <span class="assistant-quick-label">Acessos rápidos</span>
       <div class="assistant-chip-group">
-        <button class="assistant-chip" data-assistant-action="keyboard">Navegação por teclado</button>
-        <button class="assistant-chip" data-assistant-action="audio">Audiodescrição</button>
-        <button class="assistant-chip" data-assistant-action="libras">Conteúdos em Libras</button>
-        <button class="assistant-chip" data-assistant-action="accessibleVisit">Visita acessível</button>
+        <button class="assistant-chip" type="button" data-assistant-action="keyboard">Navegação por teclado</button>
+        <button class="assistant-chip" type="button" data-assistant-action="audio">Audiodescrição</button>
+        <button class="assistant-chip" type="button" data-assistant-action="libras">Conteúdos em Libras</button>
+        <button class="assistant-chip" type="button" data-assistant-action="accessibleVisit">Visita acessível</button>
       </div>
     </div>
+
     <div class="panel-body" id="assistantMessages" role="log" aria-live="polite" aria-relevant="additions text" tabindex="0">
-      <div class="message bot">Olá! Posso ajudar na busca, no planejamento da visita e no acesso a recursos como audiodescrição, Libras, navegação por teclado e linguagem simples.</div>
-      <div class="message bot">Você pode digitar uma pergunta livre ou usar um dos acessos rápidos acima.</div>
+      <div class="message bot">
+        <p>Olá! Posso ajudar na busca, no planejamento da visita e no acesso a recursos como audiodescrição, Libras e navegação por teclado.</p>
+      </div>
+      <div class="message bot">
+        <p>Você pode digitar uma pergunta livre ou usar um dos acessos rápidos acima.</p>
+      </div>
     </div>
+
     <div class="assistant-note" id="assistantNote">Enter envia a pergunta. Esc fecha o painel. Alt + A abre o assistente.</div>
+
     <div class="panel-footer">
       <label for="assistantInput" class="sr-only">Digite sua pergunta para o assistente</label>
-      <input id="assistantInput" type="text" placeholder="Digite sua pergunta. Ex.: preciso de conteúdos com audiodescrição" aria-describedby="assistantNote" />
-      <button class="btn primary" id="sendAssistant">Enviar</button>
+      <input
+        id="assistantInput"
+        type="text"
+        placeholder="Digite sua pergunta. Ex.: preciso de conteúdos com audiodescrição"
+        aria-describedby="assistantNote"
+      />
+      <button class="btn primary" id="sendAssistant" type="button">Enviar</button>
     </div>
   </aside>
 
@@ -386,17 +600,20 @@
     <div class="panel-header">
       <div>
         <strong id="detailTitle">Detalhes</strong>
-        <p class="muted" id="detailSubtitle" style="margin:4px 0 0;">Contexto, relações e visita</p>
+        <p class="muted" id="detailSubtitle">Contexto, relações e visita</p>
       </div>
-      <button class="close-btn" id="closeDetail">✕</button>
+      <button class="close-btn" id="closeDetail" type="button" aria-label="Fechar detalhes">&times;</button>
     </div>
+
     <div class="panel-body" id="detailBody"></div>
+
     <div class="panel-footer">
-      <button class="btn secondary" id="detailRecommendation">Ver relacionadas</button>
-      <button class="btn primary" id="detailVisit">Planejar visita</button>
+      <button class="btn secondary" id="detailRecommendation" type="button">Ver relacionadas</button>
+      <button class="btn primary" id="detailVisit" type="button">Planejar visita</button>
     </div>
   </aside>
 
-    <script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
+
