@@ -4,7 +4,7 @@
 
 Este projeto apresenta um **protótipo de média fidelidade** para o redesign do site da **Pinacoteca de São Paulo**, com foco em **usabilidade**, **acessibilidade**, **encontrabilidade da informação**, **mediação cultural** e **descoberta do acervo**.
 
-A proposta vai além de uma reformulação visual. O objetivo foi repensar a experiência digital da plataforma para que ela deixasse de ser apenas institucional e passasse a responder melhor às intenções reais de uso de diferentes públicos, como visitantes, estudantes, educadores e pesquisadores.
+A proposta vai além de uma reformulação visual. O objetivo foi repensar a experiência digital da plataforma para que ela deixasse de ser apenas institucional e passasse a responder melhor às intenções reais de uso de diferentes públicos, como visitantes, estudantes, pessoas com deficiência, educadores e pesquisadores.
 
 O protótipo foi desenvolvido em **HTML, CSS e JavaScript**, simulando uma navegação mais fluida, acessível e orientada por contexto, com integração entre visita, acervo, trilhas curatoriais, conteúdos educativos e recursos assistivos.
 
